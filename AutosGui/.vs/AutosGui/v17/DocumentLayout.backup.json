@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\uhrben042\\Downloads\\20260227\\AutosGui\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A45CFF7-7CDF-4EC1-BEE2-D421CCCBF41F}|AutosGui\\AutosGui.csproj|c:\\users\\uhrben042\\downloads\\20260227\\autosgui\\autosgui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A45CFF7-7CDF-4EC1-BEE2-D421CCCBF41F}|AutosGui\\AutosGui.csproj|solutionrelative:autosgui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A45CFF7-7CDF-4EC1-BEE2-D421CCCBF41F}|AutosGui\\AutosGui.csproj|c:\\users\\uhrben042\\downloads\\20260227\\autosgui\\autosgui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A45CFF7-7CDF-4EC1-BEE2-D421CCCBF41F}|AutosGui\\AutosGui.csproj|solutionrelative:autosgui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A45CFF7-7CDF-4EC1-BEE2-D421CCCBF41F}|AutosGui\\AutosGui.csproj|c:\\users\\uhrben042\\downloads\\20260227\\autosgui\\autosgui\\auto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A45CFF7-7CDF-4EC1-BEE2-D421CCCBF41F}|AutosGui\\AutosGui.csproj|solutionrelative:autosgui\\auto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A45CFF7-7CDF-4EC1-BEE2-D421CCCBF41F}|AutosGui\\AutosGui.csproj|c:\\users\\uhrben042\\downloads\\20260227\\autosgui\\autosgui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9A45CFF7-7CDF-4EC1-BEE2-D421CCCBF41F}|AutosGui\\AutosGui.csproj|solutionrelative:autosgui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\uhrben042\\Downloads\\20260227\\AutosGui\\AutosGui\\Program.cs",
+              "RelativeDocumentMoniker": "AutosGui\\Program.cs",
+              "ToolTip": "C:\\Users\\uhrben042\\Downloads\\20260227\\AutosGui\\AutosGui\\Program.cs",
+              "RelativeToolTip": "AutosGui\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T09:19:46.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\uhrben042\\Downloads\\20260227\\AutosGui\\AutosGui\\Form1.cs",
+              "RelativeDocumentMoniker": "AutosGui\\Form1.cs",
+              "ToolTip": "C:\\Users\\uhrben042\\Downloads\\20260227\\AutosGui\\AutosGui\\Form1.cs",
+              "RelativeToolTip": "AutosGui\\Form1.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAIwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T09:19:54.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Auto.cs",
+              "DocumentMoniker": "C:\\Users\\uhrben042\\Downloads\\20260227\\AutosGui\\AutosGui\\Auto.cs",
+              "RelativeDocumentMoniker": "AutosGui\\Auto.cs",
+              "ToolTip": "C:\\Users\\uhrben042\\Downloads\\20260227\\AutosGui\\AutosGui\\Auto.cs",
+              "RelativeToolTip": "AutosGui\\Auto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T09:18:00.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\uhrben042\\Downloads\\20260227\\AutosGui\\AutosGui\\Form1.cs",
+              "RelativeDocumentMoniker": "AutosGui\\Form1.cs",
+              "ToolTip": "C:\\Users\\uhrben042\\Downloads\\20260227\\AutosGui\\AutosGui\\Form1.cs [Design]",
+              "RelativeToolTip": "AutosGui\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T09:16:14.418Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

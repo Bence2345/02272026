@@ -1,0 +1,7 @@
+C:\Users\uhrben042\Downloads\20260227\Autos\Autos\bin\Debug\Autos.exe.config
+C:\Users\uhrben042\Downloads\20260227\Autos\Autos\bin\Debug\Autos.exe
+C:\Users\uhrben042\Downloads\20260227\Autos\Autos\bin\Debug\Autos.pdb
+C:\Users\uhrben042\Downloads\20260227\Autos\Autos\obj\Debug\Autos.csproj.AssemblyReference.cache
+C:\Users\uhrben042\Downloads\20260227\Autos\Autos\obj\Debug\Autos.csproj.CoreCompileInputs.cache
+C:\Users\uhrben042\Downloads\20260227\Autos\Autos\obj\Debug\Autos.exe
+C:\Users\uhrben042\Downloads\20260227\Autos\Autos\obj\Debug\Autos.pdb

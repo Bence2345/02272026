@@ -1,0 +1,9 @@
+C:\Users\uhrben042\Downloads\20260227\AutosGui\AutosGui\bin\Debug\AutosGui.exe.config
+C:\Users\uhrben042\Downloads\20260227\AutosGui\AutosGui\bin\Debug\AutosGui.exe
+C:\Users\uhrben042\Downloads\20260227\AutosGui\AutosGui\bin\Debug\AutosGui.pdb
+C:\Users\uhrben042\Downloads\20260227\AutosGui\AutosGui\obj\Debug\AutosGui.csproj.AssemblyReference.cache
+C:\Users\uhrben042\Downloads\20260227\AutosGui\AutosGui\obj\Debug\AutosGui.Properties.Resources.resources
+C:\Users\uhrben042\Downloads\20260227\AutosGui\AutosGui\obj\Debug\AutosGui.csproj.GenerateResource.cache
+C:\Users\uhrben042\Downloads\20260227\AutosGui\AutosGui\obj\Debug\AutosGui.csproj.CoreCompileInputs.cache
+C:\Users\uhrben042\Downloads\20260227\AutosGui\AutosGui\obj\Debug\AutosGui.exe
+C:\Users\uhrben042\Downloads\20260227\AutosGui\AutosGui\obj\Debug\AutosGui.pdb
